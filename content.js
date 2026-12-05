@@ -85,12 +85,6 @@ window.RECS_TOUR = [
     "time": ""
   },
   {
-    "date": "2027-01-15",
-    "city": "Anzin",
-    "url": "https://www.fnacspectacles.com/event/laurent-baffie-oh-p-laurent-tournee-cite-des-congres-de-valenciennes-21172134/",
-    "time": ""
-  },
-  {
     "date": "2027-01-16",
     "city": "Arras",
     "url": "https://www.ticketmaster.fr/fr/manifestation/laurent-baffie-billet/idmanif/637201/idtier/7478460",
